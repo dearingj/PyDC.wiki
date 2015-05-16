@@ -1,0 +1,2 @@
+This page is for wiki entries related to the Dragon Code.
+There is currently no content on this page. Information about the Dragon Code can be found at [this archived site](https://web.archive.org/web/20120206225118/http://www.wyrm.org.uk/dc/)
